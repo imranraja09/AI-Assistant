@@ -1,0 +1,53 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python Cache & Logs
+__pycache__/
+*.py[cod]
+*$py.class
+*.log
+error_log.txt
+
+# Data & Media
+Data/*.mp3
+Data/*.wav
+Data/*.mp4
+Data/*.gif
+# Excluding generated speech files but keeping essential data if needed
+# You can uncomment the next line to ignore ALL json files in Data
+# Data/*.json 
+
+# RVC & AI Models
+RVC/assets/models/
+RVC/assets/logs/
+RVC/assets/indexes/
+*.pth
+*.pt
+*.onnx
+*.index
+*.bin
+
+# Node.js
+node_modules/
+dist/
+build/
+
+# Environment & Secrets
+.env
+*.env.*
+secrets.json
+
+# System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+
+# Project Specific
+/Start_AI_Assistant.bat
